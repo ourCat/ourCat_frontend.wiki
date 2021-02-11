@@ -1,6 +1,7 @@
 # Github 협업 flow
 
 ## 1.Issues에서 Issue 생성
+
 ### 1) Assigness (업무 담당), Labels, Projects 연결
 
 2. feature branch를 새로 생성
