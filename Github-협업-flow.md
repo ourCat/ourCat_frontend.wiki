@@ -1,15 +1,15 @@
 ## Github 협업 flow
 
-0. Issues에서 Issue 생성
-1) Assigness (업무 담당), Labels, Projects 연결
+1. Issues에서 Issue 생성
+1-1. Assigness (업무 담당), Labels, Projects 연결
 
-1. feature branch를 새로 생성
-git checkout -b feat/add-input-component
+2. feature branch를 새로 생성
+2-1. git checkout -b feat/add-input-component
 
-2. commit 네이밍을 Karma 문법으로
+3. commit 네이밍을 Karma 문법으로
 http://karma-runner.github.io/6.1/dev/git-commit-msg.html
 
-1) feat(components/atom) : Input 컴포넌트 구현
+3-1. feat(components/atom) : Input 컴포넌트 구현
 2) fix(components/atom) : Input 컴포넌트 버그 수정
 3) docs : 문서 변경
 4) style : 포맷팅, 세미클론 미싱, product code no change
