@@ -43,6 +43,6 @@
 
 7. PR 병합 후
     - Revert 가능
-    - 병합된 feat 브랜치 삭제 가능
+    - 병합된 feat 브랜치 삭제 가능 ((로컬에서는 git fetch -p origin 으로 branch 동기화))
 
 8. 이슈가 칸반보드에서 Done으로 옮겨졌는지 체크
