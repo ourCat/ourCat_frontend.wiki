@@ -1,11 +1,12 @@
 # Github 협업 flow
 
-## 1.Issues에서 Issue 생성
+## 1. Issues에서 Issue 생성
 
 ### 1) Assigness (업무 담당), Labels, Projects 연결
 
-2. feature branch를 새로 생성
-2-1. git checkout -b feat/add-input-component
+## 2. feature branch를 새로 생성
+
+### 2) git checkout -b feat/add-input-component
 
 3. commit 네이밍을 Karma 문법으로
 http://karma-runner.github.io/6.1/dev/git-commit-msg.html
