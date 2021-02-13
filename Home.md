@@ -20,21 +20,25 @@
 
 매주 commit과 코드리뷰를 통해 진행과정을 공유하고 피드백을 주고 받습니다.
 
+## 🧱 stack
+
+- Design : Figma, Photoshop, Illustrator
+
+- Front-end : React, TypeScript, Next, Axios, styled-component, Atomic Design Pattern
+
+- Back-end : Nodejs, Express, MongoDB
+
 ## ⚙️ function
-
- Design : Figma, Photoshop, Illustrator
-
- Front-end : React, TypeScript, Next, Axios, styled-component, Atomic Design Pattern
-
- Back-end : Nodejs, Express, MongoDB
-
-#### 범위 설정
 
 - bare minimum : 
 
 - advance : 
 
 - nightmare : 
+
+## 🔄 function flow
+
+![스크린샷 2021-02-13 오후 4 50 21](https://user-images.githubusercontent.com/59153077/107845232-5f7bfc00-6e1d-11eb-907d-28a1bf8434ca.png)
 
 ## 👤 Ourteam Position
 
