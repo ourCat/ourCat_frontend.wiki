@@ -44,11 +44,11 @@ OurCat URL => https://ourcat.netlify.app/
 
 ## 👤 Ourteam Position
 
-- 장봄
+- 장봄 : Front-End
 
-- 김대현
+- 김대현 : Front-End
 
-- 김민재
+- 김민재 : Back-End
 
 ## 🤙 Ourteam Rule
 
