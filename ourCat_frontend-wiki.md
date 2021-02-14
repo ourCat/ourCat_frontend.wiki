@@ -5,6 +5,8 @@ Welcome to the ourCat_frontend wiki!
 
 [Github으로 협업하기](https://brunch.co.kr/@anonymdevoo/9)
 
-[Next.js 기본 파일(_app, _document)](https://velog.io/@cyranocoding/Next-js-%EA%B5%AC%EB%8F%99%EB%B0%A9%EC%8B%9D-%EA%B3%BC-getInitialProps)
+[NextJs 기본 파일(_app, _document)](https://velog.io/@cyranocoding/Next-js-%EA%B5%AC%EB%8F%99%EB%B0%A9%EC%8B%9D-%EA%B3%BC-getInitialProps)
 
 [Styled-components with Theme Provider](https://velog.io/@hoi/Styled-components-ThemeProvider%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8A%A4%ED%83%80%EC%9D%BC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
+
+[NextJs 배포](https://taeny.dev/javascript/nextjs-with-deployment-platform/)
