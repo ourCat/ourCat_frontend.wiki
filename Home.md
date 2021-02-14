@@ -46,7 +46,8 @@ OurCat URL => https://ourcat.netlify.app/
 
 ## 👤 Ourteam Position
 
-- 장봄 : Front-End
+- 장봄 : Front-End / blog => https://velog.io/@denmark-choco
+
 
 - 김대현 : Front-End
 
