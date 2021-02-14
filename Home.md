@@ -49,7 +49,7 @@ OurCat URL => https://ourcat.netlify.app/
 - 장봄 : Front-End / blog => https://velog.io/@denmark-choco
 
 
-- 김대현 : Front-End
+- 김대현 : Front-End / blog => https://velog.io/@denmark-banana
 
 - 김민재 : Back-End
 
