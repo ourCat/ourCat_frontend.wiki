@@ -24,6 +24,8 @@ OurCat URL => https://ourcat.netlify.app/
 
 ## 🧱 stack
 
+![My First Board](https://user-images.githubusercontent.com/59153077/107870550-a7158d00-6edc-11eb-8c5c-9bd0776ed783.jpg)
+
 - Design : Figma, Photoshop, Illustrator
 
 - Front-end : React, TypeScript, Next, Axios, styled-component, Atomic Design Pattern
