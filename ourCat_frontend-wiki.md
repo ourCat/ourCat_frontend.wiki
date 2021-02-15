@@ -11,4 +11,4 @@ Welcome to the ourCat_frontend wiki!
 
 [NextJs 배포](https://taeny.dev/javascript/nextjs-with-deployment-platform/)
 
-[React fontawesome & animation](https://www.daleseo.com/react-font-awesome/)
+[React fontawesome & animating icon](https://www.daleseo.com/react-font-awesome/)
