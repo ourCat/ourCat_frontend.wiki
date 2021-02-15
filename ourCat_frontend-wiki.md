@@ -10,3 +10,5 @@ Welcome to the ourCat_frontend wiki!
 [Styled-components with Theme Provider](https://velog.io/@hoi/Styled-components-ThemeProvider%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8A%A4%ED%83%80%EC%9D%BC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 
 [NextJs 배포](https://taeny.dev/javascript/nextjs-with-deployment-platform/)
+
+[React fontawesome & animation](https://www.daleseo.com/react-font-awesome/)
