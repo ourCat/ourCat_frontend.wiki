@@ -12,3 +12,7 @@ Welcome to the ourCat_frontend wiki!
 [NextJs 배포](https://taeny.dev/javascript/nextjs-with-deployment-platform/)
 
 [React fontawesome & animating icon](https://www.daleseo.com/react-font-awesome/)
+
+[NextJs & Cypress](https://imranhsayed.medium.com/using-cypress-with-next-js-for-end-to-end-testing-cypress-nextjs-example-af100609cf16)
+
+[NextJs & StoryBook](https://howdy-mj.me/next/next-ts-mobx-sc-sb/)
