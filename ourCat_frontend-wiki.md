@@ -18,3 +18,8 @@ Welcome to the ourCat_frontend wiki!
 [NextJs & StoryBook](https://howdy-mj.me/next/next-ts-mobx-sc-sb/)
 
 [react slick](https://react-slick.neostack.com/docs/example/swipe-to-slide)
+
+[StoryBook Decorators with ThemeProvider](https://storybook.js.org/docs/react/writing-stories/decorators)
+
+[StoryBook 환경에 tsconfig 경로 주입](https://olaf-go.medium.com/typescript-storybook-%ED%99%98%EA%B2%BD%EC%97%90-module-alias-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0-4a7cb8cf3011)
+
