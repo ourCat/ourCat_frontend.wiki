@@ -16,3 +16,5 @@ Welcome to the ourCat_frontend wiki!
 [NextJs & Cypress](https://imranhsayed.medium.com/using-cypress-with-next-js-for-end-to-end-testing-cypress-nextjs-example-af100609cf16)
 
 [NextJs & StoryBook](https://howdy-mj.me/next/next-ts-mobx-sc-sb/)
+
+[react slick](https://react-slick.neostack.com/docs/example/swipe-to-slide)
