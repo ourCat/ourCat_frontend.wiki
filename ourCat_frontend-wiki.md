@@ -25,3 +25,5 @@ Welcome to the ourCat_frontend wiki!
 
 [StoryBook 환경에 tsconfig 경로 주입](https://olaf-go.medium.com/typescript-storybook-%ED%99%98%EA%B2%BD%EC%97%90-module-alias-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0-4a7cb8cf3011)
 
+[NextJs 장점](https://geonlee.tistory.com/229)
+
