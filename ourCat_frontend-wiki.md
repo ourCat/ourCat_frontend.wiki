@@ -27,3 +27,5 @@ Welcome to the ourCat_frontend wiki!
 
 [NextJs 장점](https://geonlee.tistory.com/229)
 
+[VSCode Snippet 사용하기](https://velog.io/@humblego42/VSCode%EC%97%90%EC%84%9C-Snippet-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
+
