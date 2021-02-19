@@ -30,3 +30,6 @@ Welcome to the ourCat_frontend wiki!
 [VSCode Snippet 사용하기](https://velog.io/@humblego42/VSCode%EC%97%90%EC%84%9C-Snippet-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 [useCallback - 함수 재사용](https://react.vlpt.us/basic/18-useCallback.html)
+
+[React 이벤트 핸들러 네이밍](https://blog.sonim1.com/220)
+
