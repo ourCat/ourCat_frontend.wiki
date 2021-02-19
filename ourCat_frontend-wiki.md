@@ -33,3 +33,5 @@ Welcome to the ourCat_frontend wiki!
 
 [React 이벤트 핸들러 네이밍](https://blog.sonim1.com/220)
 
+[Next의 Route](https://yceffort.kr/2020/03/nextjs-01-route)
+
