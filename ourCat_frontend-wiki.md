@@ -35,3 +35,4 @@ Welcome to the ourCat_frontend wiki!
 
 [Next의 Route](https://yceffort.kr/2020/03/nextjs-01-route)
 
+[Promise.all, Promise.allSettled](https://ko.javascript.info/promise-api)
