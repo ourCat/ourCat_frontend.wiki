@@ -38,3 +38,6 @@ Welcome to the ourCat_frontend wiki!
 [Promise.all, Promise.allSettled](https://ko.javascript.info/promise-api)
 
 [FlexBox 10가지 패턴](https://d2.naver.com/helloworld/8540176)
+
+[Git stash](https://helloinyong.tistory.com/202)
+
