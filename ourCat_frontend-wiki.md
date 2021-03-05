@@ -41,3 +41,4 @@ Welcome to the ourCat_frontend wiki!
 
 [Git stash](https://helloinyong.tistory.com/202)
 
+[React component by generic function props with ts](https://stackoverflow.com/questions/51459971/type-of-generic-stateless-component-react-or-extending-generic-function-interfa)
