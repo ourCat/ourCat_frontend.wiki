@@ -44,3 +44,5 @@ Welcome to the ourCat_frontend wiki!
 [Git stash](https://helloinyong.tistory.com/202)
 
 [React component by generic function props with ts](https://stackoverflow.com/questions/51459971/type-of-generic-stateless-component-react-or-extending-generic-function-interfa)
+
+[React Children에 Props 추가하기(cloneElement, children.map)](https://medium.com/@justynazet/passing-props-to-props-children-using-react-cloneelement-and-render-props-pattern-896da70b24f6)
